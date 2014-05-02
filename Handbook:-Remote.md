@@ -40,4 +40,6 @@ This allows you to immediately begin manipulating your remote machines, instead 
 work['myproj/'].copy_to home
 ```
 
+[[Previous: Environment|Handbook:-Environment]]
+
 source: https://web.archive.org/web/http://rush.heroku.com/handbook/remote
