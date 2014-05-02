@@ -1,6 +1,7 @@
 Read and write file contents easily:
 ```
-dir['Rakefile'].contents dir['Rakefile'].write "# overwritten from rush\n"
+dir['Rakefile'].contents
+dir['Rakefile'].write "# overwritten from rush\n"
 ```
 
 Search (aka grep) the files, but without the confusing differences between grep, egrep, and Ruby regular expressions:
