@@ -38,6 +38,6 @@ puts "Specs account for #{spec_percent}% of the total code."
 puts (spec_percent >= 30) ? "Good for you!" : "Tsk, tsk."
 ```
 
-[[Previous: Shell|Handbook:-Globbering]] - [[Next: File Contents|Handbook:-Permissions]]
+[[Previous: Shell|Handbook:-Shell]] - [[Next: File Contents|Handbook:-Permissions]]
 
 source: https://web.archive.org/web/http://rush.heroku.com/handbook/file_contents
