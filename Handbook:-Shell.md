@@ -28,7 +28,11 @@ myproj['app/models/*.rb'].mate
 
 There are four commands for the operations typically referred to as move and copy, as follows:  
 ```
-file = myproj['app/models/my_model.rb'] file.rename 'renamed_model.rb' file.duplicate 'renamed_model_copy.rb' file.copy_to myproj['app/controllers/'] file.move_to home['Desktop/']
+file = myproj['app/models/my_model.rb']
+file.rename 'renamed_model.rb' 
+file.duplicate 'renamed_model_copy.rb' 
+file.copy_to myproj['app/controllers/']
+file.move_to home['Desktop/']
 ```
 
 Of course this is Ruby, so go nuts:  
