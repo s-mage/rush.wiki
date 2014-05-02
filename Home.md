@@ -1,13 +1,13 @@
 Welcome to the rush wiki!
 
-This is a fork from the original rush. Note that the links and documentation listed below do not necessarily apply to this fork, but as the original is unmaintained, they are provided here for reference.
+This is a fork from the original rush. Note that the links and documentation listed below do not necessarily apply to this fork, but as the original is unmaintained, they are provided here for reference:
 
-- original gem: https://rubygems.org/gems/rush
-- original rdocs: http://rubydoc.info/gems/rush
-- old blogposts about rush: https://web.archive.org/web/20100329033338/http://adam.blog.heroku.com/past/tags/rush
-- rush mailing list: https://groups.google.com/forum/#!forum/ruby-shell
+- **gem**: https://rubygems.org/gems/rush
+- **rdocs**: http://rubydoc.info/gems/rush
+- **blogposts**: https://web.archive.org/web/20100329033338/http://adam.blog.heroku.com/past/tags/rush
+- **mailing list**: https://groups.google.com/forum/#!forum/ruby-shell
 
-I converted the handbook from rush.heroku.com (no longer online):
+I converted the **handbook** from rush.heroku.com (no longer online):
 
 ### Rush Handbook
 
