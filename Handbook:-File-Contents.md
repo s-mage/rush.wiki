@@ -30,9 +30,9 @@ myproj['**/*.rb'].replace_contents!(/OldClass/, 'NewClass')
 
 Don't forget - this is Ruby!
 ```
-spec_lines = myproj['**/*_spec.rb'].line_count total_lines \
-           = myproj['**/*.rb'].line_count spec_percent     \
-           = (spec_lines * 100 / total_lines).round 
+spec_lines   = myproj['**/*_spec.rb'].line_count
+total_lines  = myproj['**/*.rb'].line_count 
+spec_percent = (spec_lines * 100 / total_lines).round 
 puts "Specs account for #{spec_percent}% of the total code."
 puts (spec_percent >= 30) ? "Good for you!" : "Tsk, tsk."
 ```
