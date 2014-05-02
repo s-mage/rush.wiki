@@ -9,4 +9,7 @@ local = Rush::Box.new('localhost')
 local['/Users/adam/new_file.txt'].create.write "Hello, world"
 ```
 
+[[Previous: Bash|Handbook:-Bash]] - [[Next: Environment|Handbook:-Environment]]
+
+
 source: https://web.archive.org/web/http://rush.heroku.com/handbook/library
