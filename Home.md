@@ -1,6 +1,11 @@
 Welcome to the rush wiki!
 
-I converted the handbook from rush.heroku.com (no longer online):
+This is a fork from the original rush. Note that the links and documentation listed below do not necessarily apply to this fork, but as the original is unmaintained, they are provided here for reference.
+
+- the original gem can be found here: https://rubygems.org/gems/rush
+- the original heredocs can be found here: http://rubydoc.info/gems/rush
+
+I converted the handbook from rush.heroku.com (no longer online): https://rubygems.org/gems/rush
 
 ### Rush Handbook
 
