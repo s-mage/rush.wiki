@@ -27,4 +27,7 @@ The `:user` parameter will use sudo capability, if you're root or a sudoer:
 box.bash '/etc/init.d/nginx reload', :user => 'root'
 ```
 
+[[Previous: Processes|Handbook:-Processes]] - [[Next: Library|Handbook:-Library]]
+
+
 source: https://web.archive.org/web/http://rush.heroku.com/handbook/bash
