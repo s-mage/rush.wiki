@@ -22,7 +22,7 @@ Pass in a hash of variables to set the environment:
 box['/var/www/myapp/'].bash 'mongrel_rails start', :env => { :RAILS_ENV => 'production' }
 ```
 
-The :user parameter will use sudo capability, if you're root or an sudoer:
+The `:user` parameter will use sudo capability, if you're root or a sudoer:
 ```ruby
 box.bash '/etc/init.d/nginx reload', :user => 'root'
 ```
