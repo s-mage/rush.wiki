@@ -39,3 +39,5 @@ Of course this is Ruby, so go nuts:
 ```
 file.rename file.name.gsub(/(.+)_(model|obj)/, '\\2_\\1')
 ```
+
+source: https://web.archive.org/web/http://rush.heroku.com/handbook/shell
