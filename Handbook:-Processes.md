@@ -5,7 +5,7 @@ box.processes
 
 This returns a ProcessSet which behaves like an array, but also lets you do bulk actions (like "kill") on the entire set.
 
-In the shell, "processes" by itself is a shortcut to Rush::Box.new.processes.
+In the shell, "processes" by itself is a shortcut to `Rush::Box.new.processes`.
 
 Processes have fields uid, pid, command, cmdline, mem, and cpu. Use filter to reduce the set to the entries you want:
 ```
