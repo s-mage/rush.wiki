@@ -1,4 +1,4 @@
-## Quickstart
+### Quickstart
 
 Put the rush code tree on the server you wish to access remotely, and make sure rushd is the path. The client must be able to connect via ssh (ideally, with an authorized_keys to avoid excessive password prompting).
 
@@ -10,13 +10,13 @@ remote['/'].ls
 
 It will establish an ssh tunnel, launch rushd on the remote machine, and if everything worked, you'll get a directory listing of the root dir of the remote machine.
 
-## Details
+### Details
 
 rushd is a Mongrel handler which runs on port 7770. It uses http basic authentication to authorize the connection, and as such, should not be used bare over the internet. Currently rushd uses ssh tunnels, although a standard webserver SSL wrapper could also be used.
 
 Credentials are stored in ~/.rush/credentials on the client side and ~/.rush/passwords on the server side. Credentials are auto-generated if they don't exist, and auto-added server side. This is not intended to be a strong security measure, but an extra layer of protection to avoid other users on the same local machine from being able to connect to your rushd.
 
-## Tips
+### Tips
 
 You can copy or move files or directories between two remote machines, although this pipes the data through the client. For example:
 ```ruby
