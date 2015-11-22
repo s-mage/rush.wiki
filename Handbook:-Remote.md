@@ -1,3 +1,7 @@
+### Remote functions don't work!
+
+Sorry, for now nothing from the description below works. Maybe one day I'll figure out a good way to fix it.
+
 ### Quickstart
 
 Put the rush code tree on the server you wish to access remotely, and make sure rushd is the path. The client must be able to connect via ssh (ideally, with an authorized_keys to avoid excessive password prompting).
