@@ -1,3 +1,6 @@
+To change schell, use `chsh` command (please read man: http://linux.die.net/man/1/chsh ). Rush executable is in
+`project_folder/bin/rush`.
+
 To use the shell, add rush/bin to your path, and then run "rush" at the regular unix shell. You can also specify the complete path if you'd rather not add it to your path.
 
 Once in the shell, there is no concept of current working directory. Instead, dirs are assigned to variables. There are two variables defined automatically: root, and home. From here you can use square backets to describe a file path. For example, accessing the myproj dir from your home directory would be:  
